@@ -43,12 +43,12 @@ Avant de commencer, le skill demande en une seule question ce qui lui manque : l
 
 ## Le mode « page + mot-clé »
 
-Pour faire ranker, écrire ou améliorer une page précise. Il faut le mot-clé, le pays Google et le domaine. Les quatre premières étapes sont en lecture seule : rien n'est modifié et l'article n'est pas écrit avant que le brief soit validé.
+Pour faire ranker, écrire ou améliorer une page précise. Il faut le mot-clé, le pays Google et le domaine. Les quatre premières étapes sont en lecture seule : rien n'est modifié et l'article n'est pas écrit avant que le brief soit validé. Un seul mot-clé est traité par passage, et tout chiffre sans source est marqué `[CHECK]` : la page ne part pas en ligne tant qu'il en reste un.
 
 1. **Décortiquer la page 1.** Les 10 résultats organiques : type de page, ce que chacun apporte, le schéma dominant, les « Autres questions posées » mot pour mot. Puis **le manque** : ce qu'aucun des 3 premiers ne fait. Sans lui, il n'y a pas encore de page à écrire.
 2. **Verrouiller l'intention.** Chaque mot-clé candidat est classé *dead* (vidéos, forums ou marque au-dessus, simple définition), *low value* (la personne veut la page officielle) ou *open* (une page du site peut répondre). Priorité aux recherches d'évaluation : « meilleur X », « X vs Y », « alternative à X », « avis X », « prix X ».
 3. **Le brief, dirigé par l'utilisateur.** Mettre à jour une page existante plutôt qu'en créer une jumelle, viser la longueur des 3 premiers, title et H2, puis les « questions que toi seul peux répondre » : ce que l'utilisateur a vraiment payé, mesuré, utilisé, et son verdict.
-4. **Les vraies données.** Sur 90 jours : clics, impressions et position page par page, position en direct, domaines référents vers l'URL exacte comparés au top 3, présence dans le sitemap, et un verdict sur ce qui bloque (contenu, title, liens internes ou liens externes).
+4. **Les vraies données.** Sur 90 jours : clics, impressions et position page par page, position en direct, domaines référents vers l'URL exacte comparés au top 3 (si l'écart est hors de portée, Claude s'arrête sur ce mot-clé et propose une variante plus précise), présence dans le sitemap, et un verdict sur ce qui bloque (contenu, title, liens internes ou liens externes).
 5. **Brouillon, revue humaine, puis 90 jours.** Le premier jet n'est jamais publié tel quel. Revue de l'utilisateur, puis revue finale de la page en ligne (title, liens internes, 3 à 5 nouveaux liens, meta description) et un verdict : ce qu'on change maintenant, ce qu'on laisse reposer 90 jours.
 
 ## Installation
