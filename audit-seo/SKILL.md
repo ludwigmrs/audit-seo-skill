@@ -165,6 +165,8 @@ Une ligne de pourquoi par mot-clé (de quoi est fait le top 3, qui cherche). Sig
 
 Top 3 fait uniquement d'articles = requête informationnelle (trafic sans clients). Top 3 avec pages outil, catégories, services ou comparatifs = des acheteurs. Priorité aux recherches d'évaluation : « meilleur X », « X vs Y », « alternative à X », « avis X », « prix X ». Ce sont aussi celles que lancent les IA quand on leur demande une recommandation.
 
+**Arrêt hors autorité**, avant tout brief : compare les domaines référents de chaque page du top 3 à ceux de la page du site si elle existe, sinon au total du site. Si chacune en a beaucoup plus (repère : plus de 5 fois, ou plus de 20 domaines d'écart sur un site de moins de 6 mois), arrête sur ce mot-clé. Écris « arrêt : hors autorité », les chiffres comparés, et propose une variante plus longue ou plus précise (« meilleur X pour [usage] », « X vs Y », « alternative à X ») dont le top 3 est à portée. Le mot-clé principal attend que le site ait grandi.
+
 ## P3. Le brief (l'utilisateur dirige)
 
 1. Le site a-t-il déjà une page sur ce sujet ? Si oui : **mettre à jour plutôt que créer**, pour ne pas mettre deux pages sur la même recherche ni jeter l'historique. Cherche les jumelles (deux pages au même angle et à la même intention) et fais trancher le rôle de chacune.
@@ -180,9 +182,7 @@ Sur 90 jours, dans le pays visé :
 
 1. Clics, impressions, position moyenne, page par page, et le total du site sur le même périmètre. La seule position Search Console qui compte : une page sur une requête exacte (la moyenne d'une page mélange des centaines de requêtes).
 2. La position Google en direct de la meilleure page aujourd'hui.
-3. **Domaines référents vers l'URL exacte** : la page du site contre chacune du top 3. Pas le nombre de backlinks, pas l'autorité du domaine. Un écart de domaine hors de portée cache souvent un écart de page rattrapable.
-   **Arrêt hors autorité** : si les pages du top 3 ont chacune beaucoup plus de domaines référents que le site n'en a au total (repère : plus de 5 fois, ou plus de 20 domaines d'écart sur un site de moins de 6 mois), arrête sur ce mot-clé. Écris « arrêt : hors autorité », les chiffres comparés, et propose une variante plus longue ou plus précise (« meilleur X pour [usage] », « X vs Y », « alternative à X ») dont le top 3 est à portée. Le mot-clé principal attend que le site ait grandi.
-4. Verdict en une ligne : le blocage vient-il du contenu, du title, des liens internes ou des liens vers la page ? Si ce sont les liens, ne réécris pas le texte : réécrire relance l'horloge.
+3. **Domaines référents vers l'URL exacte** : la page du site contre chacune du top 3. Pas le nombre de backlinks, pas l'autorité du domaine. Un écart de domaine hors de portée cache souvent un écart de page rattrapable.4. Verdict en une ligne : le blocage vient-il du contenu, du title, des liens internes ou des liens vers la page ? Si ce sont les liens, ne réécris pas le texte : réécrire relance l'horloge.
 5. La page est-elle dans le sitemap ?
 
 ## P5. Brouillon, revue humaine, puis 90 jours
